@@ -1,4 +1,4 @@
-# fmn-social-sleep
+# fly-video-tracking-sleep
 
 Video-tracking and sleep-analysis scripts used in:
 
